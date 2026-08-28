@@ -6,4 +6,4 @@ compatibility_date = "2026-01-01"
 # paste the "id" it prints into the line below.
 [[kv_namespaces]]
 binding = "PING_STORE"
-id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
+id = "bdeb59112bd044859f5270849490423e"
