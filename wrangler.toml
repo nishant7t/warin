@@ -1,0 +1,9 @@
+name = "wari-backend"
+main = "src/index.js"
+compatibility_date = "2026-01-01"
+
+# After running:  wrangler kv namespace create PING_STORE
+# paste the "id" it prints into the line below.
+[[kv_namespaces]]
+binding = "PING_STORE"
+id = "PASTE_YOUR_KV_NAMESPACE_ID_HERE"
