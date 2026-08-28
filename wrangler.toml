@@ -1,5 +1,5 @@
 name = "wari-backend"
-main = "src/index.js"
+main = "index.js"
 compatibility_date = "2026-01-01"
 
 # After running:  wrangler kv namespace create PING_STORE
